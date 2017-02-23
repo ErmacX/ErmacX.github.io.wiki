@@ -5,6 +5,6 @@
 ***
 2/23/2017  
 
-Q@ : I'm 42 and the Australian PM calling out Israel for sabotaging peace in the Middle East is a unique, watershed moment. Anybody else find it instructive that there is a virtually a complete media blackout in America? Say it out loud. Of course you will be called an anti-semite - that shouldn't bother you anymore.  
+Q@ : I'm 42 and the Australian PM calling out Israel for sabotaging peace in the Middle East is a unique, watershed moment. Anybody else find it instructive that there is virtually a complete media blackout in America? Say it out loud. Of course you will be called an anti-semite - that shouldn't bother you anymore.  
 ___
 
